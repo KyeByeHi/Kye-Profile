@@ -15,6 +15,6 @@
 
 #Ambitious Project Parts <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=C" />
+    <img src="https://skillicons.dev/icons?i=C#" />
   </a>
 </p>
