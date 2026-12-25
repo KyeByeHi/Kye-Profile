@@ -36,7 +36,29 @@
 | **Friend-feedback bot** | Second Discord bot collecting feedback from friends; merging the two is the plan | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) |
 | **Desktop prompt displays** | Two 4" ESP32-S3 touchscreens in 3D-printed stands, swipe for the next joke/quote, 10,000 prompts each | ![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | **Voracious: Power Hungry** | Minecraft server design with friends — custom weapons, KOTH, black market, Lifesteal | ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **Image → 3D print** | Turning images into printable files for the H2D | ![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab%20H2D-00AE42?style=flat-square&logo=bambulab&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) |
+| [**Image → 3D print**](https://github.com/KyeByeHi/3d-print-ai-v1) 🔒 | Turning images into printable files for the H2D | ![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab%20H2D-00AE42?style=flat-square&logo=bambulab&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) |
+
+</div>
+
+## 🗂️ More repos from the pile
+
+Some of these are private/hidden repos, so the links only open for me and collaborators. The names are still part of the project pile.
+
+<div align="center">
+
+| Repo | What it is | Stack / status |
+|---|---|---|
+| [**3d-print-ai-v1**](https://github.com/KyeByeHi/3d-print-ai-v1) | Image-to-3D-print experiments for the Bambu Lab H2D | 🔒 Private |
+| [**Enhanced-Alternate-Persona**](https://github.com/KyeByeHi/Enhanced-Alternate-Persona) | Generate Alternate Personas V2 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
+| [**Alternate-Persona**](https://github.com/KyeByeHi/Alternate-Persona) | Earlier alternate-persona generator | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) 🔒 Private |
+| [**Gacha-Game-Knowledge-Calculator**](https://github.com/KyeByeHi/Gacha-Game-Knowledge-Calculator) | Guide/calculator project for gacha games | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
+| [**Flight-Patten-Location-Finder**](https://github.com/KyeByeHi/Flight-Patten-Location-Finder) | Flight-pattern / airplane-noise location experiment | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
+| [**discord-download-txt-reloader**](https://github.com/KyeByeHi/discord-download-txt-reloader) | Discord download/text reloading utility | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 🔒 Private |
+| [**NT_Game-Design**](https://github.com/KyeByeHi/NT_Game-Design) | Game design project | 🔒 Private |
+| [**The-Internet-Scanner**](https://github.com/KyeByeHi/The-Internet-Scanner) | Internet scanning experiment | 🔒 Private |
+| [**Sumo-venv**](https://github.com/KyeByeHi/Sumo-venv) | Python environment/project sandbox | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 🔒 Private |
+| [**TBHX**](https://github.com/KyeByeHi/TBHX) | To Be Hero X fan/project repo | 🔒 Private |
+| [**My-Python-Projects**](https://github.com/KyeByeHi/My-Python-Projects) | Early Python projects from when this whole pile started | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 🌐 Public |
 
 </div>
 
