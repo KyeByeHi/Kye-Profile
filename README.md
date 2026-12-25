@@ -1,12 +1,15 @@
 <div align="center">
 
-# Hi there 👋, I'm Kye
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Kye%20%F0%9F%91%8B&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20builder%20%C2%B7%20Python%20%C2%B7%20Discord%20bots%20%C2%B7%20Self-hosting%20%C2%B7%203D%20printing&descAlignY=58&descSize=16" width="100%" />
 
-### Student builder · Python · Discord bots · Self-hosting · 3D printing
+<a href="https://github.com/KyeByeHi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=I+dream+up+more+projects+than+I+finish;but+the+pile+keeps+getting+smaller;Python+%7C+Cybersecurity+%7C+Discord+bots;Self-hosting+%7C+Minecraft+%7C+3D+printing" alt="Typing intro" />
+</a>
 
-I dream up more projects than I finish — but the pile keeps getting smaller.
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-KyeByeHi-181717?style=flat&logo=github)](https://github.com/KyeByeHi)
+[![GitHub](https://img.shields.io/badge/GitHub-KyeByeHi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KyeByeHi)
+[![Profile views](https://komarev.com/ghpvc/?username=KyeByeHi&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/KyeByeHi)
 ![Visitors](https://count.getloli.com/@KyeByeHi?name=KyeByeHi&theme=moebooru&padding=7&offset=0&align=top&scale=0.75&pixelated=1&darkmode=0)
 
 </div>
@@ -25,51 +28,102 @@ I dream up more projects than I finish — but the pile keeps getting smaller.
 
 ## 🚀 Featured projects
 
-| Project | What it is |
-|---|---|
-| **Local Ai - Kye** | Discord bot running a local LLM with Ollama for chat + image generation |
-| **Friend-feedback bot** | Second Discord bot collecting feedback from friends; merging the two is the plan |
-| **Desktop prompt displays** | Two 4" ESP32-S3 touchscreens in 3D-printed stands, swipe for the next joke/quote, 10,000 prompts each |
-| **Voracious: Power Hungry** | Minecraft server design with friends — custom weapons, KOTH, black market, Lifesteal |
-| **Image → 3D print** | Turning images into printable files for the H2D |
+<div align="center">
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Local Ai - Kye** | Discord bot running a local LLM for chat + image generation | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) |
+| **Friend-feedback bot** | Second Discord bot collecting feedback from friends; merging the two is the plan | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) |
+| **Desktop prompt displays** | Two 4" ESP32-S3 touchscreens in 3D-printed stands, swipe for the next joke/quote, 10,000 prompts each | ![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Voracious: Power Hungry** | Minecraft server design with friends — custom weapons, KOTH, black market, Lifesteal | ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **Image → 3D print** | Turning images into printable files for the H2D | ![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab%20H2D-00AE42?style=flat-square&logo=bambulab&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) |
+
+</div>
 
 ## 🛠️ Languages and tools
 
+<div align="center">
+
 **Pretty good, but not good (yet):**
 
-[![My Skills](https://skillicons.dev/icons?i=python,html,css,js)](https://skillicons.dev)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,cs&perline=10" />
+</a>
 
 **Getting there:**
 
-[![Getting There](https://skillicons.dev/icons?i=cs,docker,linux,git,github,vscode,discord)](https://skillicons.dev)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,java,cpp,docker,linux,git,github,vscode,discord&perline=10" />
+</a>
 
 **Unfinished-project attributes / ambitious-project parts:**
 
-[![Exploring](https://skillicons.dev/icons?i=kubernetes,raspberrypi,arduino,blender)](https://skillicons.dev)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=kubernetes,raspberrypi,arduino,blender,sqlite,postgres,mysql,redis,nginx,cloudflare&perline=10" />
+</a>
+
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+<details>
+<summary><b>🧪 More stuff I'm messing with</b></summary>
+
+<br/>
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=bash,powershell,md,json,yaml,regex,sqlite,postgres,redis,nginx,aws,gcp,azure,firebase,supabase,vercel,netlify,figma,photoshop,premiere,aftereffects,unity,unreal,godot&perline=12" />
+</a>
+
+</div>
+
+Some of these are “learning,” some are “installed it once,” and some are pure ambition. That's the whole brand.
+
+</details>
 
 ## 📊 GitHub stats
 
 <div align="center">
 
-![Kye's GitHub stats](https://github-readme-stats.vercel.app/api?username=KyeByeHi&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KyeByeHi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyeByeHi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KyeByeHi&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=KyeByeHi&theme=tokyonight&hide_border=true" />
 
-![GitHub streak](https://streak-stats.demolab.com?user=KyeByeHi&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KyeByeHi&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KyeByeHi&theme=tokyo-night&hide_border=true)
+<img src="https://github-profile-trophy.vercel.app/?username=KyeByeHi&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
 
 </div>
 
 ## 📫 How to reach me
 
-- GitHub: [@KyeByeHi](https://github.com/KyeByeHi)
-- Discord: ask me
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/@KyeByeHi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KyeByeHi)
+[![Discord](https://img.shields.io/badge/Discord-ask%20me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
+
+</div>
 
 ---
 
 <div align="center">
 
 *Thanks for stopping by. Visitors counted since the rename.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%" />
 
 </div>
