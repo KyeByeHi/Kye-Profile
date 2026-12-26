@@ -50,14 +50,9 @@ Some of these are private/hidden repos, so the links only open for me and collab
 |---|---|---|
 | [**3d-print-ai-v1**](https://github.com/KyeByeHi/3d-print-ai-v1) | Image-to-3D-print experiments for the Bambu Lab H2D | 🔒 Private |
 | [**Enhanced-Alternate-Persona**](https://github.com/KyeByeHi/Enhanced-Alternate-Persona) | Generate Alternate Personas V2 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
-| [**Alternate-Persona**](https://github.com/KyeByeHi/Alternate-Persona) | Earlier alternate-persona generator | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) 🔒 Private |
 | [**Gacha-Game-Knowledge-Calculator**](https://github.com/KyeByeHi/Gacha-Game-Knowledge-Calculator) | Guide/calculator project for gacha games | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
 | [**Flight-Patten-Location-Finder**](https://github.com/KyeByeHi/Flight-Patten-Location-Finder) | Flight-pattern / airplane-noise location experiment | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
-| [**discord-download-txt-reloader**](https://github.com/KyeByeHi/discord-download-txt-reloader) | Discord download/text reloading utility | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 🔒 Private |
-| [**NT_Game-Design**](https://github.com/KyeByeHi/NT_Game-Design) | Game design project | 🔒 Private |
 | [**The-Internet-Scanner**](https://github.com/KyeByeHi/The-Internet-Scanner) | Internet scanning experiment | 🔒 Private |
-| [**Sumo-venv**](https://github.com/KyeByeHi/Sumo-venv) | Python environment/project sandbox | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 🔒 Private |
-| [**TBHX**](https://github.com/KyeByeHi/TBHX) | To Be Hero X fan/project repo | 🔒 Private |
 | [**My-Python-Projects**](https://github.com/KyeByeHi/My-Python-Projects) | Early Python projects from when this whole pile started | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 🌐 Public |
 
 </div>
