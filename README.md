@@ -111,6 +111,18 @@ Some of these are “learning,” some are “installed it once,” and some are
 
 </details>
 
+## 🎨 Design & lists I learn from
+
+Curated lists from my stars — the list of lists and friends:
+
+[![Awesome](https://img.shields.io/badge/sindresorhus%2Fawesome-list%20of%20lists-8A2BE2?style=for-the-badge)](https://github.com/sindresorhus/awesome)
+[![Design Tools](https://img.shields.io/badge/Awesome--Design--Tools-FF6B6B?style=for-the-badge)](https://github.com/goabstract/Awesome-Design-Tools)
+[![Frontend](https://img.shields.io/badge/frontend--dev--bookmarks-4ECDC4?style=for-the-badge)](https://github.com/dypsilon/frontend-dev-bookmarks)
+[![Design Patterns](https://img.shields.io/badge/awesome--design--patterns-FFD93D?style=for-the-badge)](https://github.com/DovAmir/awesome-design-patterns)
+[![System Design](https://img.shields.io/badge/awesome--system--design-6BCB77?style=for-the-badge)](https://github.com/ashishps1/awesome-system-design-resources)
+[![Selfhosted](https://img.shields.io/badge/awesome--selfhosted-4D96FF?style=for-the-badge)](https://github.com/awesome-selfhosted/awesome-selfhosted)
+[![ACG](https://img.shields.io/badge/awesome--acg-FF8FAB?style=for-the-badge)](https://github.com/moeoverflow/awesome-acg)
+
 ## 📊 GitHub stats
 
 <div align="center">
@@ -131,7 +143,8 @@ Some of these are “learning,” some are “installed it once,” and some are
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/@KyeByeHi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KyeByeHi)
-[![Discord](https://img.shields.io/badge/Discord-ask%20me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
+[![Discord](https://img.shields.io/badge/Discord-ask%20me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://kye.moe/redirect/discord)
+[![Website](https://img.shields.io/badge/kye.moe-7c9cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kye.moe)
 
 </div>
 
