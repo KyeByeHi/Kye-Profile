@@ -49,7 +49,7 @@ Some of these are private/hidden repos, so the links only open for me and collab
 | Repo | What it is | Stack / status |
 |---|---|---|
 | [**3d-print-ai-v1**](https://github.com/KyeByeHi/3d-print-ai-v1) | Image-to-3D-print experiments for the Bambu Lab H2D | 🔒 Private |
-| [**Enhanced-Alternate-Persona**](https://github.com/KyeByeHi/Enhanced-Alternate-Persona) | Generate Alternate Personas V2 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
+| [**Enhanced-Alternate-Persona**](https://github.com/KyeByeHi/Enhanced-Alternate-Persona) | Generate Alternate Personas V2 — [live demo](https://altpersona.kye.moe/home) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
 | [**Gacha-Game-Knowledge-Calculator**](https://github.com/KyeByeHi/Gacha-Game-Knowledge-Calculator) | Guide/calculator project for gacha games | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
 | [**Flight-Patten-Location-Finder**](https://github.com/KyeByeHi/Flight-Patten-Location-Finder) | Flight-pattern / airplane-noise location experiment | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) 🔒 Private |
 | [**The-Internet-Scanner**](https://github.com/KyeByeHi/The-Internet-Scanner) | Internet scanning experiment | 🔒 Private |
