@@ -17,7 +17,7 @@
 
 ## 🔭 About me
 
-- 🌱 Currently building: a private Discord DM bot (local LLM via Ollama), desktop joke/quote displays on ESP32-S3 touchscreens, and a Minecraft server called **Voracious: Power Hungry**
+- 🌱 Currently building: **Cat-Astrophe-Bot** (Discord leaderboards + update log for the Roblox game CAT-ASTROPHE!, running on Cloudflare Workers), a private Discord DM bot (local LLM via Ollama), desktop joke/quote displays on ESP32-S3 touchscreens, and a Minecraft server called **Voracious: Power Hungry**
 - 🏆 **OpenEDG PCEP-30-02** — Certified Entry-Level Python Programmer *(March 2024)*
 - 🚑 Submitted a Python emergency-response project on Devpost for **HSHacks** *(April 2024)*
 - 🔐 Learning cybersecurity: Google Cybersecurity coursework, Burp Suite, Hashcat on my own test hashes, PortSwigger labs
@@ -31,6 +31,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Cat-Astrophe-Bot**](https://github.com/KyeByeHi/Cat-Astrophe-Bot) 🔒 | Discord bot for CAT-ASTROPHE! — leaderboards, private control panel, `/update-log` | ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) |
+| [**Cat-Astrophe-Updates_Log**](https://github.com/KyeByeHi/Cat-Astrophe-Updates_Log) | CAT-ASTROPHE! update notes powering the bot's `/update-log` | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) 🌐 Public |
 | **Local Ai - Kye** | Discord bot running a local LLM for chat + image generation | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) |
 | **Friend-feedback bot** | Second Discord bot collecting feedback from friends; merging the two is the plan | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) |
 | **Desktop prompt displays** | Two 4" ESP32-S3 touchscreens in 3D-printed stands, swipe for the next joke/quote, 10,000 prompts each | ![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
