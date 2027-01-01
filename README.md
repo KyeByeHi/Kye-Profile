@@ -9,7 +9,6 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-KyeByeHi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KyeByeHi)
-[![Profile views](https://komarev.com/ghpvc/?username=KyeByeHi&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/KyeByeHi)
 ![Visitors](https://count.getloli.com/@KyeByeHi?name=KyeByeHi&theme=moebooru&padding=7&offset=0&align=top&scale=0.75&pixelated=1&darkmode=0)
 
 </div>
